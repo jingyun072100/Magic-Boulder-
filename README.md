@@ -10,11 +10,11 @@
 
 游戏内近景：
 
-![Magic Boulder 游戏内近景](images/magic-boulder-ingame.png)
+![Magic Boulder 游戏内近景](magic-boulder-ingame.png)
 
 在 Ike 周围的轨道：
 
-![Magic Boulder 在 Ike 周围的轨道](images/magic-boulder-orbit.png)
+![Magic Boulder 在 Ike 周围的轨道](magic-boulder-orbit.png)
 
 ## 这个 MOD 做了什么
 
@@ -166,6 +166,8 @@ KSP 对“从存档中移除天体”没有干净的自动处理。只要存档�
 
 ```
 README.md                           本说明
+magic-boulder-ingame.png            游戏内近景截图
+magic-boulder-orbit.png             在 Ike 周围的轨道截图
 GameData/MagicBoulder/
 ├─ Config/MagicBoulder-Kopernicus.cfg   Kopernicus 天体定义
 ├─ PluginData/MagicBoulder_Icon.png     地图/轨道图标
